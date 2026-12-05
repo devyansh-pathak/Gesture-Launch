@@ -5,7 +5,7 @@ from mediapipe.tasks.python import vision
 import time
 import math
 import webbrowser
-model_path = r"C:\Users\ASUS\Downloads\hand_landmarker.task"
+model_path = "hand_landmarker.task"
 yt="https://www.youtube.com/"
 ig="https://www.instagram.com/"
 gpt="https://chatgpt.com/"
