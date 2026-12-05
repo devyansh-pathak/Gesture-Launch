@@ -1,14 +1,14 @@
 # ✋ Gesture Launcher
 
-Hand gestures se apps kholo — bina keyboard ya mouse ke. Webcam ke saamne bas ungliyan dikhao, aur app khul jaata hai.
+Launch your favorite apps with hand gestures, no keyboard or mouse needed. Just show your fingers to the webcam and the app opens.
 
-Built with **Python, OpenCV aur MediaPipe**.
+Built with **Python, OpenCV and MediaPipe**.
 
 ## 🎯 Features
 
 - Real-time hand tracking via webcam
-- Finger counting se app launch
-- Lightweight aur fast — CPU par bhi smooth chalta hai
+- Launches apps based on finger count
+- Lightweight and fast, runs smoothly even on CPU
 
 ## 🖐️ Gesture Mapping
 
@@ -39,17 +39,17 @@ pip install -r requirements.txt
 python main.py
 ```
 
-1. Webcam ke saamne haath rakho
-2. Ungliyan utni dikhao jitni app ke liye chahiye
-3. Gesture kuch second hold karo — app launch ho jaayega
-4. Band karne ke liye `q` dabao
+1. Place your hand in front of the webcam
+2. Show as many fingers as the app you want to open
+3. Hold the gesture for a few seconds until the app launches
+4. Press `q` to quit
 
 ## ⚙️ How It Works
 
-1. OpenCV webcam se frames capture karta hai
-2. MediaPipe Hands 21 hand landmarks detect karta hai
-3. Fingertip aur knuckle landmarks compare karke count nikalta hai ki kaun si ungliyan upar hain
-4. Count ke hisaab se related app/website browser mein khulta hai
+1. OpenCV captures frames from the webcam
+2. MediaPipe Hands detects 21 hand landmarks
+3. Fingertip and knuckle landmarks are compared to count which fingers are up
+4. The finger count maps to an app or website, which opens in the browser
 
 ## 📁 Project Structure
 
@@ -62,13 +62,13 @@ gesture-launcher/
 
 ## 🔮 Future Improvements
 
-- Custom gestures aur apps configure karne ka option
-- Left/right hand ke liye alag actions
-- Gesture hold-time aur cooldown settings
+- Configurable custom gestures and apps
+- Separate actions for left and right hand
+- Adjustable gesture hold-time and cooldown
 
 ## 🤝 Contributing
 
-Pull requests welcome hain. Bade changes ke liye pehle issue khol lo.
+Pull requests are welcome. For major changes, please open an issue first.
 
 ## 👤 Author
 
