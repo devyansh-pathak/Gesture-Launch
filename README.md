@@ -42,7 +42,7 @@ python main.py
 1. Place your hand in front of the webcam
 2. Show as many fingers as the app you want to open
 3. Hold the gesture for a few seconds until the app launches
-4. Press `q` to quit
+4. Press `esc` to quit
 
 ## ⚙️ How It Works
 
