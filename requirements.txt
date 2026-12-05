@@ -1,0 +1,13 @@
+# Gesture Launcher dependencies
+# Python 3.9 - 3.12 recommended
+
+# Hand landmark detection (Tasks API needs >= 0.10)
+mediapipe>=0.10.9
+
+# Webcam capture and frame processing
+opencv-python>=4.8.0
+
+# Array handling (also pulled in by the above)
+numpy>=1.24.0
+
+# Note: time, math and webbrowser are built into Python, no install needed

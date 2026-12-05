@@ -33,10 +33,22 @@ cd gesture-launcher
 pip install -r requirements.txt
 ```
 
+Download the MediaPipe hand landmarker model and place it in the project folder:
+
+```bash
+# macOS / Linux
+curl -O https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task
+
+# Windows (PowerShell)
+curl.exe -O https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task
+```
+
+Then set `model_path` in `hand_url.py` to `"hand_landmarker.task"`.
+
 ## ▶️ Usage
 
 ```bash
-python main.py
+python hand_url.py
 ```
 
 1. Place your hand in front of the webcam
@@ -55,7 +67,8 @@ python main.py
 
 ```
 gesture-launcher/
-├── main.py
+├── hand_url.py
+├── hand_landmarker.task
 ├── requirements.txt
 └── README.md
 ```
